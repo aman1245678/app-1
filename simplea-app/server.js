@@ -4,7 +4,7 @@ const User = require("./models/User");
 
 const app = express();
 const PORT = 4000;
-
+// hello
 app.use(express.json());
 mongoose
   .connect("mongodb://ahhhahvhashvhajdhakn/userdb")
@@ -50,5 +50,4 @@ app.delete("/users/:id", async (req, res) => {
   }
 });
 
-
-app.listen(PORT,()=> console.log(`server is running on ${PORT}`))
+app.listen(PORT, () => console.log(`server is running on ${PORT}`));
