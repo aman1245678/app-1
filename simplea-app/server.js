@@ -3,7 +3,7 @@ const mongoose = require("mongoose");
 const User = require("./models/User");
 
 const app = express();
-const PORT = 4000;
+const PORT = 3000;
 // hello
 app.use(express.json());
 mongoose
